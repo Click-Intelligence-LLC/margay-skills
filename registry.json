@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-03-20T00:00:00Z",
+  "skills": [
+    {
+      "name": "hello-world",
+      "description": "A test skill for Skill Hub validation. Says hello in various languages.",
+      "version": "1.0.0",
+      "tools": ["say-hello"],
+      "dependencies": [],
+      "downloadUrl": "https://raw.githubusercontent.com/Click-Intelligence-LLC/margay-skills/main/hello-world.tar.gz",
+      "sha256": "a7320a94005f4beebffa1422056934e40ffb59cba4b14423c2daa6c529325c77"
+    }
+  ]
+}
